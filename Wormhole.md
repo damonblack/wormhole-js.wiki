@@ -1,5 +1,3 @@
-
-# Wormhole
 _insert some narrative babble supporting the setup_
 
 
